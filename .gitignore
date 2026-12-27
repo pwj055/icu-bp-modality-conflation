@@ -1,0 +1,21 @@
+# Ignore raw or derived PhysioNet data files (PhysioNet DUA protection)
+*.csv
+*.csv.gz
+*.parquet
+*.feather
+*.rds
+*.rdata
+*.RData
+*.json
+*.zip
+*.tif
+*.tiff
+*.pdf
+*.docx
+data/
+results/
+figures/
+.DS_Store
+__pycache__/
+.Rhistory
+.Rproj.user/
